@@ -1,0 +1,9 @@
+{
+  "id": "my-ramadhan",
+  "name": "My Ramadhan",
+  "version": "1.0.0",
+  "minAppVersion": "1.0.0",
+  "description": "Your daily Ramadhan companion — fasting, prayers, Quran, and more with weekly and end-of-Ramadhan recaps.",
+  "author": "ervinismu",
+  "isDesktopOnly": false
+}

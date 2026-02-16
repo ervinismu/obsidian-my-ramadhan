@@ -1,0 +1,42 @@
+{
+  "lang": "en",
+  "startDate": "2026-02-15",
+  "endDate": "2026-03-21",
+  "days": {
+    "2026-02-16": {
+      "fasting": true,
+      "fastingReason": "",
+      "prayers": {
+        "fajr": "onTime",
+        "dhuhr": "onTime",
+        "asr": "onTime",
+        "maghrib": "onTime",
+        "isha": "onTime"
+      },
+      "quranJuz": [],
+      "sadaqah": "",
+      "reflection": "",
+      "tarawih": false,
+      "tahajjud": false,
+      "dhikr": false
+    },
+    "2026-02-15": {
+      "fasting": true,
+      "fastingReason": "",
+      "prayers": {
+        "fajr": null,
+        "dhuhr": null,
+        "asr": null,
+        "maghrib": null,
+        "isha": null
+      },
+      "quranJuz": [],
+      "sadaqah": "",
+      "reflection": "",
+      "tarawih": false,
+      "tahajjud": false,
+      "dhikr": false
+    }
+  },
+  "futureNote": ""
+}
